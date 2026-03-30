@@ -99,6 +99,10 @@ environments `NWC_CONNECTION_STRING=nostr+walletconnect://your_key_here` (create
 
 See the [N8N paid chat workflow](examples/n8n-paid-chat-stdio) for a full example
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/getalby-nwc-mcp-server).
+
 ## Modes
 
 ### STDIO
